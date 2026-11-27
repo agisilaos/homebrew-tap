@@ -1,24 +1,24 @@
 class Protonmailcli < Formula
-  desc "Proton Mail Bridge CLI for terminal workflows"
-  homepage "https://github.com/agisilaos/protonmailcli"
-  license "MIT"
-  version "0.2.2"
+  desc 'Proton Mail Bridge CLI for terminal workflows'
+  homepage 'https://github.com/agisilaos/protonmailcli'
+  license 'MIT'
+  version '0.3.0'
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/agisilaos/protonmailcli/releases/download/v0.2.2/protonmailcli_0.2.2_darwin_arm64.tar.gz"
-      sha256 "48ebc4d32333c748dbe6025c1643996bdacd67460af9f5b90fe5224ed4870aff"
+      url 'https://github.com/agisilaos/protonmailcli/releases/download/v0.3.0/protonmailcli_0.3.0_darwin_arm64.tar.gz'
+      sha256 'e08bbcf1c8bb8f100f985d19dbff8e88fa7a0accdc47bc06603c411ebf366638'
     else
-      url "https://github.com/agisilaos/protonmailcli/releases/download/v0.2.2/protonmailcli_0.2.2_darwin_amd64.tar.gz"
-      sha256 "352ddc668fce687178f0c857b12b8060a4a7e9864ebf99f4afb391694ce2aaef"
+      url 'https://github.com/agisilaos/protonmailcli/releases/download/v0.3.0/protonmailcli_0.3.0_darwin_amd64.tar.gz'
+      sha256 'ec05fb7e4098a44b4dc23695b029c04aedc6fa5f51ee76069556abcc9f6d574d'
     end
   end
 
   def install
-    bin.install "protonmailcli"
+    bin.install 'protonmailcli'
   end
 
   test do
-    shell_output("#{bin}/protonmailcli --version")
+    assert_match version.to_s, shell_output("\"#{bin}/protonmailcli\" " + '--version')
   end
 end
