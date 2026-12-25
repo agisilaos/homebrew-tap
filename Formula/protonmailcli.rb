@@ -2,15 +2,15 @@ class Protonmailcli < Formula
   desc 'Proton Mail Bridge CLI for terminal workflows'
   homepage 'https://github.com/agisilaos/protonmailcli'
   license 'MIT'
-  version '0.3.1'
+  version '0.4.0'
 
   on_macos do
     if Hardware::CPU.arm?
-      url 'https://github.com/agisilaos/protonmailcli/releases/download/v0.3.1/protonmailcli_0.3.1_darwin_arm64.tar.gz'
-      sha256 'e8734430a38cf5ce5a614b388b9ce5d751ebdf6c01fd8073f3be75fc88f17d31'
+      url 'https://github.com/agisilaos/protonmailcli/releases/download/v0.4.0/protonmailcli_0.4.0_darwin_arm64.tar.gz'
+      sha256 '618b2f4c7d1b15c542cdc18a854b34dac51be15bc1bf57db02a77764b878aeff'
     else
-      url 'https://github.com/agisilaos/protonmailcli/releases/download/v0.3.1/protonmailcli_0.3.1_darwin_amd64.tar.gz'
-      sha256 '4546898f65ceb2e9e44b69ed5808bc83b4f2c2bd8fc9ba7f692c01e289acf527'
+      url 'https://github.com/agisilaos/protonmailcli/releases/download/v0.4.0/protonmailcli_0.4.0_darwin_amd64.tar.gz'
+      sha256 'f0ae784971933d69b7c24b29945708fd16721f61fad8008ac2c1078275a8407c'
     end
   end
 
