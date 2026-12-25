@@ -2,15 +2,15 @@ class Pocketcastsctl < Formula
   desc "macOS CLI for Pocket Casts Web Player control"
   homepage "https://github.com/agisilaos/pocketcastsctl"
   license "MIT"
-  version "0.1.8"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/agisilaos/pocketcastsctl/releases/download/v0.1.8/pocketcastsctl_0.1.8_darwin_arm64.tar.gz"
-      sha256 "5cf26323bf85af72fe3f3ef48403752b929597b3fc2cc3509ff54a214d2e61b1"
+      url "https://github.com/agisilaos/pocketcastsctl/releases/download/v0.2.0/pocketcastsctl_0.2.0_darwin_arm64.tar.gz"
+      sha256 "b400a9a35697360530f789c0b49de73dbc6660282606eb673669d0fefa052821"
     else
-      url "https://github.com/agisilaos/pocketcastsctl/releases/download/v0.1.8/pocketcastsctl_0.1.8_darwin_amd64.tar.gz"
-      sha256 "fa02faaa428edc3490cb202058b963622b67f141ae465071d233c7e437137580"
+      url "https://github.com/agisilaos/pocketcastsctl/releases/download/v0.2.0/pocketcastsctl_0.2.0_darwin_amd64.tar.gz"
+      sha256 "f9ad96c96597c4157f33e67620fdf7e86f02b790f48b286ee5226d517be079ce"
     end
   end
 
