@@ -2,15 +2,15 @@ class Homepodctl < Formula
   desc 'macOS CLI for Apple Music + HomePod control'
   homepage 'https://github.com/agisilaos/homepodctl'
   license 'MIT'
-  version '0.4.0'
+  version '0.5.0'
 
   on_macos do
     if Hardware::CPU.arm?
-      url 'https://github.com/agisilaos/homepodctl/releases/download/v0.4.0/homepodctl_0.4.0_darwin_arm64.tar.gz'
-      sha256 'e808eb8d6f373067e5c0c5084ea633f20597587607e897e31800938b7da8455e'
+      url 'https://github.com/agisilaos/homepodctl/releases/download/v0.5.0/homepodctl_0.5.0_darwin_arm64.tar.gz'
+      sha256 'e1a3b2e219485f94c8c331054fa41148777841d0a3aef7ba9d457464244106b8'
     else
-      url 'https://github.com/agisilaos/homepodctl/releases/download/v0.4.0/homepodctl_0.4.0_darwin_amd64.tar.gz'
-      sha256 'f8102a8ca199d350c2123b49b3ffce5116f8733cabcd9496a51e794095347943'
+      url 'https://github.com/agisilaos/homepodctl/releases/download/v0.5.0/homepodctl_0.5.0_darwin_amd64.tar.gz'
+      sha256 '690230f21f9c62a0d007321ffbfbd61b17ba0135761248543fdf2b2b680054f2'
     end
   end
 
