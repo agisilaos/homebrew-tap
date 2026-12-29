@@ -2,15 +2,15 @@ class TodoistCli < Formula
   desc 'Agentic CLI for Todoist'
   homepage 'https://github.com/agisilaos/todoist-cli'
   license 'MIT'
-  version '0.10.2'
+  version '0.11.0'
 
   on_macos do
     if Hardware::CPU.arm?
-      url 'https://github.com/agisilaos/todoist-cli/releases/download/v0.10.2/todoist-cli_0.10.2_darwin_arm64.tar.gz'
-      sha256 '54eb345a4c3d7ecbf316dcd531d7d445352cd53ed34dc07c8d653ecdf8811ccf'
+      url 'https://github.com/agisilaos/todoist-cli/releases/download/v0.11.0/todoist-cli_0.11.0_darwin_arm64.tar.gz'
+      sha256 '817514338ace82943972aa3980b03176ac64833cc639e8607e798f3905ec7fe6'
     else
-      url 'https://github.com/agisilaos/todoist-cli/releases/download/v0.10.2/todoist-cli_0.10.2_darwin_amd64.tar.gz'
-      sha256 'bb0259cdf0d03a645842207d2492f449e646fd51ddfbe4256464aba82a5179ba'
+      url 'https://github.com/agisilaos/todoist-cli/releases/download/v0.11.0/todoist-cli_0.11.0_darwin_amd64.tar.gz'
+      sha256 '23eadff0c3718b4353c92dc1bdf751f8c29b19479651d4a80f0853c44c224088'
     end
   end
 
